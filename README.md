@@ -4,7 +4,7 @@
 
 I build practical AI and data solutions, from agentic AI systems and predictive models to interactive analytics dashboards. My projects bring together machine learning, data analysis, and software engineering. I'm interested in AI engineering and data analytics opportunities where I can solve real-world problems.
 
-[🌐 View my live portfolio](https://portfolio-website-abhash-gupta.vercel.app/)
+[🌐 View my live portfolio](https://portfolio-abhashgupta.vercel.app/)
 
 ## Featured projects
 
@@ -27,4 +27,4 @@ I build practical AI and data solutions, from agentic AI systems and predictive 
 
 Open to AI engineering, data analytics, and machine learning opportunities.
 
-[Portfolio](https://portfolio-website-abhash-gupta.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/abhashgupta/) · [Explore my repositories](https://github.com/abhash02?tab=repositories)
+[Portfolio](https://portfolio-abhashgupta.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/abhashgupta/) · [Explore my repositories](https://github.com/abhash02?tab=repositories)
