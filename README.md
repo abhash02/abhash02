@@ -1,8 +1,8 @@
 # Hi, I'm Abhash Gupta 👋
 
-**Python Developer | Applied AI & Machine Learning | Web Applications**
+**AI Engineer | Data Analyst | Machine Learning**
 
-I build practical software projects that turn data and AI into useful, accessible applications. My work explores agentic AI, secure code review, machine learning and interactive web dashboards.
+I build practical AI and data solutions, from agentic AI systems and predictive models to interactive analytics dashboards. My projects bring together machine learning, data analysis, and software engineering. I'm interested in AI engineering and data analytics opportunities where I can solve real-world problems.
 
 [🌐 View my live portfolio](https://portfolio-website-abhash-gupta.vercel.app/)
 
@@ -25,6 +25,6 @@ I build practical software projects that turn data and AI into useful, accessibl
 
 ## Let's connect
 
-Interested in web development, AI-powered applications and collaborative projects.
+Open to AI engineering, data analytics, and machine learning opportunities.
 
 [Portfolio](https://portfolio-website-abhash-gupta.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/abhashgupta/) · [Explore my repositories](https://github.com/abhash02?tab=repositories)
