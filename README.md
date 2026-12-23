@@ -4,6 +4,8 @@
 
 I build practical software projects that turn data and AI into useful, accessible applications. My work explores agentic AI, secure code review, machine learning and interactive web dashboards.
 
+[🌐 View my live portfolio](https://portfolio-website-abhash-gupta.vercel.app/)
+
 ## Featured projects
 
 | Project | What it does | Stack |
@@ -25,4 +27,4 @@ I build practical software projects that turn data and AI into useful, accessibl
 
 Interested in web development, AI-powered applications and collaborative projects.
 
-[LinkedIn](https://www.linkedin.com/in/abhashgupta/) · [Explore my repositories](https://github.com/abhash02?tab=repositories)
+[Portfolio](https://portfolio-website-abhash-gupta.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/abhashgupta/) · [Explore my repositories](https://github.com/abhash02?tab=repositories)
